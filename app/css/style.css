@@ -6,8 +6,10 @@
     --ff: "Inter", sans-serif;
     --tf: "Raleway", sans-serif;
     --colorbody: #0d0d0E;
+    --colorbody2: #1c1c1f;
     --colorwhite: #ffffff;
     --colorblack: black;
+    --colorglow:;
     --colorprimary1: #F89C3D;
     --colorprimary2: #F27934;
     --colorsecondary1: #41E0FD;
@@ -35,7 +37,12 @@ div {
     max-width: 640px;
 }
 
+.menubox {
+    background: var(--colorbody2);
+    padding: 16px;
+    border-radius: 16px;
 
+}
 /* Fonts */
 
 h1 {
@@ -172,7 +179,7 @@ a:hover {
 }
 
 .allRightsReserved {
-    align-self: center;
+    align-items: center;
 
 }
 
