@@ -18,7 +18,7 @@
     --colorgradientsecondary: linear-gradient(45deg, var(--colorsecondary1) 0%, var(--colorsecondary2) 100%);
     --h1: bold 32px var(--tf);
     --h2: 600 20px var(--ff);
-    --p: 400 16px/24px var(--ff);
+    --p: 300 16px/24px var(--ff);
 
 }
 
