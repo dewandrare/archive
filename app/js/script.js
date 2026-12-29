@@ -1,4 +1,4 @@
-fetch('/footer.html?nocache=${new Date().getTime()}')
+fetch('../../footer.html?nocache=${new Date().getTime()}')
     .then(response => response.text())
     .then(data => {
         document.getElementById('footer').innerHTML = data;
